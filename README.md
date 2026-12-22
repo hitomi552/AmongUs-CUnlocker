@@ -1,15 +1,17 @@
-## Unlockable Cosmetics
+## 🔓 Unlockable Cosmetics
+
+### Christmas Bundle
+
+<img src="https://static.wikia.nocookie.net/among-us-wiki/images/6/6e/Christmas.png/revision/latest?cb=20201009031032" width="140">
+
+<details open>
+<summary><b>Included Cosmetics (8)</b></summary>
 
 <table>
   <tr>
     <th width="120">Preview</th>
     <th width="240">Cosmetic</th>
     <th width="280">Cosmetic ID</th>
-  </tr>
-
-  <tr>
-    <td align="center"><img src="https://static.wikia.nocookie.net/among-us-wiki/images/6/6e/Christmas.png/revision/latest?cb=20201009031032" width="100"></td>
-    <td colspan="2"><b>Christmas Bundle</b></td>
   </tr>
   <tr>
     <td align="center"><img src="https://static.wikia.nocookie.net/among-us-wiki/images/d/db/Can%27tdy_Cane.png/revision/latest?cb=20210616151540" width="72"></td>
@@ -51,10 +53,24 @@
     <td>Toy Dude</td>
     <td><code>hat_pk06_ElfHat</code></td>
   </tr>
+</table>
 
+</details>
+
+---
+
+### Halloween Hat Bundle 2019
+
+<img src="https://static.wikia.nocookie.net/among-us-wiki/images/2/2e/Halloween_Hat_Bundle_2019_cover_art.png/revision/latest?cb=20241004040747" width="140">
+
+<details open>
+<summary><b>Included Cosmetics (13)</b></summary>
+
+<table>
   <tr>
-    <td align="center"><img src="https://static.wikia.nocookie.net/among-us-wiki/images/2/2e/Halloween_Hat_Bundle_2019_cover_art.png/revision/latest?cb=20241004040747" width="100"></td>
-    <td colspan="2"><b>Halloween Hat Bundle 2019</b></td>
+    <th width="120">Preview</th>
+    <th width="240">Cosmetic</th>
+    <th width="280">Cosmetic ID</th>
   </tr>
   <tr>
     <td align="center"><img src="https://static.wikia.nocookie.net/among-us-wiki/images/6/61/Batbean.png/revision/latest?cb=20210616151839" width="72"></td>
@@ -121,9 +137,19 @@
     <td>Plagued (Visor)</td>
     <td><code>visor_pk01_PlagueVisor</code></td>
   </tr>
+</table>
 
+</details>
+
+---
+
+### Limited & Event Cosmetics
+
+<table>
   <tr>
-    <th colspan="3">Limited & Event Cosmetics</th>
+    <th width="120">Preview</th>
+    <th width="240">Cosmetic</th>
+    <th width="280">Cosmetic ID</th>
   </tr>
   <tr>
     <td align="center"><img src="https://static.wikia.nocookie.net/among-us-wiki/images/0/05/New_Years_2019.png/revision/latest?cb=20210616143838" height="72"></td>
@@ -145,9 +171,17 @@
     <td>Glitch</td>
     <td><code>pet_test</code></td>
   </tr>
+</table>
 
+---
+
+### PlayStation Exclusives
+
+<table>
   <tr>
-    <th colspan="3">PlayStation Exclusives</th>
+    <th width="120">Preview</th>
+    <th width="240">Cosmetic</th>
+    <th width="280">Cosmetic ID</th>
   </tr>
   <tr>
     <td align="center"><img src="https://static.wikia.nocookie.net/among-us-wiki/images/e/e7/Ratchet%27s_Cap.png/revision/latest?cb=20220331181828" width="72"></td>
@@ -164,9 +198,17 @@
     <td>Clank</td>
     <td><code>pet_clank</code></td>
   </tr>
+</table>
 
+---
+
+### Xbox Exclusives
+
+<table>
   <tr>
-    <th colspan="3">Xbox Exclusives</th>
+    <th width="120">Preview</th>
+    <th width="240">Cosmetic</th>
+    <th width="280">Cosmetic ID</th>
   </tr>
   <tr>
     <td align="center"><img src="https://static.wikia.nocookie.net/among-us-wiki/images/6/6b/Spartan_Helmet.png/revision/latest?cb=20220331184730" width="72"></td>
@@ -183,9 +225,17 @@
     <td>Guilty Spark</td>
     <td><code>pet_GuiltySpark</code></td>
   </tr>
+</table>
 
+---
+
+### Exclusive Cosmicubes
+
+<table>
   <tr>
-    <th colspan="3">Exclusive Cosmicubes</th>
+    <th width="120">Preview</th>
+    <th width="240">Cosmicube</th>
+    <th width="280">Cosmetic ID</th>
   </tr>
   <tr>
     <td align="center"><img src="https://static.wikia.nocookie.net/among-us-wiki/images/c/c1/Innersloth_Cosmicube_cover.png/revision/latest?cb=20220331221356" height="100"></td>
@@ -194,4 +244,6 @@
   </tr>
 </table>
 
-<sub>Images and cosmetic information sourced from the Among Us Wiki.</sub>
+---
+
+<sub>Images and cosmetic information sourced from the <a href="https://among-us.fandom.com/">Among Us Wiki</a>.</sub>
