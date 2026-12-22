@@ -125,13 +125,14 @@
 </table>
 </details>
 
-<h3>Limited & Event Cosmetics</h3>
-
 <table>
   <tr>
     <th width="72">Preview</th>
     <th width="180">Cosmetic</th>
     <th width="200">Cosmetic ID</th>
+  </tr>
+  <tr>
+    <th colspan="3" align="left">Limited &amp; Event Cosmetics</th>
   </tr>
   <tr>
     <td align="center" valign="middle"><img src="https://static.wikia.nocookie.net/among-us-wiki/images/0/05/New_Years_2019.png/revision/latest?cb=20210616143838" alt="New Years 2019" height="56"></td>
@@ -153,15 +154,8 @@
     <td>Glitch</td>
     <td><code>pet_test</code></td>
   </tr>
-</table>
-
-<h3>PlayStation Exclusives</h3>
-
-<table>
   <tr>
-    <th width="72">Preview</th>
-    <th width="180">Cosmetic</th>
-    <th width="200">Cosmetic ID</th>
+    <th colspan="3" align="left">PlayStation Exclusives</th>
   </tr>
   <tr>
     <td align="center" valign="middle"><img src="https://static.wikia.nocookie.net/among-us-wiki/images/e/e7/Ratchet%27s_Cap.png/revision/latest?cb=20220331181828" alt="Ratchet&#x27;s Cap" width="48"></td>
@@ -178,15 +172,8 @@
     <td>Clank</td>
     <td><code>pet_clank</code></td>
   </tr>
-</table>
-
-<h3>Xbox Exclusives</h3>
-
-<table>
   <tr>
-    <th width="72">Preview</th>
-    <th width="180">Cosmetic</th>
-    <th width="200">Cosmetic ID</th>
+    <th colspan="3" align="left">Xbox Exclusives</th>
   </tr>
   <tr>
     <td align="center" valign="middle"><img src="https://static.wikia.nocookie.net/among-us-wiki/images/6/6b/Spartan_Helmet.png/revision/latest?cb=20220331184730" alt="Spartan Helmet" width="48"></td>
@@ -203,15 +190,8 @@
     <td>Guilty Spark</td>
     <td><code>pet_GuiltySpark</code></td>
   </tr>
-</table>
-
-<h3>Exclusive Cosmicubes</h3>
-
-<table>
   <tr>
-    <th width="72">Preview</th>
-    <th width="180">Cosmicube</th>
-    <th width="200">Cosmetic ID</th>
+    <th colspan="3" align="left">Exclusive Cosmicubes</th>
   </tr>
   <tr>
     <td align="center" valign="middle"><img src="https://static.wikia.nocookie.net/among-us-wiki/images/c/c1/Innersloth_Cosmicube_cover.png/revision/latest?cb=20220331221356" alt="Innersloth Cosmicube" height="55"></td>
