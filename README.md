@@ -1,9 +1,10 @@
-🔓 Unlockable Cosmetics
+<h2>🔓 Unlockable Cosmetics</h2>
 
-Christmas Bundle
-<img src="https://static.wikia.nocookie.net/among-us-wiki/images/6/6e/Christmas.png/revision/latest?cb=20201009031032" alt="Christmas Bundle" width="47"><details open>
-<summary><b>Included Cosmetics (8)</b></summary>
+<h3>Christmas Bundle</h3>
 
+<img src="https://static.wikia.nocookie.net/among-us-wiki/images/6/6e/Christmas.png/revision/latest?cb=20201009031032" alt="Christmas Bundle" width="47">
+
+<details open="open"><summary>Included Cosmetics (8)</summary>
 <table>
   <tr>
     <th width="72">Preview</th>
@@ -50,9 +51,17 @@ Christmas Bundle
     <td>Toy Dude</td>
     <td><code>hat_pk06_ElfHat</code></td>
   </tr>
-</table></details>Halloween Hat Bundle 2019
-<img src="https://static.wikia.nocookie.net/among-us-wiki/images/2/2e/Halloween_Hat_Bundle_2019_cover_art.png/revision/latest?cb=20241004040747" alt="Halloween Hat Bundle 2019" height="55"><details open>
-<summary><b>Included Cosmetics (13)</b></summary><table>
+</table>
+</details>
+
+<hr>
+
+<h3>Halloween Hat Bundle 2019</h3>
+
+<img src="https://static.wikia.nocookie.net/among-us-wiki/images/2/2e/Halloween_Hat_Bundle_2019_cover_art.png/revision/latest?cb=20241004040747" alt="Halloween Hat Bundle 2019" height="55">
+
+<details open="open"><summary>Included Cosmetics (13)</summary>
+<table>
   <tr>
     <th width="72">Preview</th>
     <th width="180">Cosmetic</th>
@@ -123,7 +132,13 @@ Christmas Bundle
     <td>Plagued (Visor)</td>
     <td><code>visor_pk01_PlagueVisor</code></td>
   </tr>
-</table></details>Limited & Event Cosmetics
+</table>
+</details>
+
+<hr>
+
+<h3>Limited & Event Cosmetics</h3>
+
 <table>
   <tr>
     <th width="72">Preview</th>
@@ -150,7 +165,12 @@ Christmas Bundle
     <td>Glitch</td>
     <td><code>pet_test</code></td>
   </tr>
-</table>PlayStation Exclusives
+</table>
+
+<hr>
+
+<h3>PlayStation Exclusives</h3>
+
 <table>
   <tr>
     <th width="72">Preview</th>
@@ -172,7 +192,12 @@ Christmas Bundle
     <td>Clank</td>
     <td><code>pet_clank</code></td>
   </tr>
-</table>Xbox Exclusives
+</table>
+
+<hr>
+
+<h3>Xbox Exclusives</h3>
+
 <table>
   <tr>
     <th width="72">Preview</th>
@@ -194,7 +219,12 @@ Christmas Bundle
     <td>Guilty Spark</td>
     <td><code>pet_GuiltySpark</code></td>
   </tr>
-</table>Exclusive Cosmicubes
+</table>
+
+<hr>
+
+<h3>Exclusive Cosmicubes</h3>
+
 <table>
   <tr>
     <th width="72">Preview</th>
@@ -206,4 +236,8 @@ Christmas Bundle
     <td>Innersloth Cosmicube</td>
     <td>—</td>
   </tr>
-</table><sub>Images and cosmetic information sourced from the <a href="https://among-us.fandom.com/">Among Us Wiki</a>.</sub>
+</table>
+
+<hr>
+
+<sub>Images and cosmetic information sourced from the <a href="https://among-us.fandom.com/">Among Us Wiki</a>.</sub>
