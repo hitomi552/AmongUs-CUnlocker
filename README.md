@@ -1,4 +1,4 @@
-<h1 align="center">Among Us Unlocker</h1>
+<h1 align="center">Among Us Cunlocker</h1>
 
 <p align="center">
   <b>Unlock Rare Cosmetics</b>
