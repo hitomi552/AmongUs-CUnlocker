@@ -1,88 +1,197 @@
-## 🔓 Unlockable Cosmetics
-
-### 🎄 Limited-Time Cosmetics
+## Unlockable Cosmetics
 
 <table>
   <tr>
-    <td align="center">
-      <img src="https://static.wikia.nocookie.net/among-us-wiki/images/6/6e/Christmas.png/revision/latest?cb=20201009031032" height="100"><br>
-      <b>Christmas Bundle</b>
-    </td>
-    <td align="center">
-      <img src="https://static.wikia.nocookie.net/among-us-wiki/images/2/2e/Halloween_Hat_Bundle_2019_cover_art.png/revision/latest?cb=20241004040747" height="100"><br>
-      <b>Halloween Hat Bundle 2019</b>
-    </td>
-    <td align="center">
-      <img src="https://static.wikia.nocookie.net/among-us-wiki/images/0/05/New_Years_2019.png/revision/latest?cb=20210616143838" height="100"><br>
-      <b>New Years 2019</b>
-    </td>
+    <th width="120">Preview</th>
+    <th width="240">Cosmetic</th>
+    <th width="280">Cosmetic ID</th>
   </tr>
-</table>
 
-### 💎 Exclusive Cosmetics
-
-<table>
   <tr>
-    <td align="center">
-      <img src="https://static.wikia.nocookie.net/among-us-wiki/images/9/90/Traffic_Jam_purple.png/revision/latest?cb=20210708124157" height="100"><br>
-      <b>Traffic Jam Purple</b>
-    </td>
-    <td align="center">
-      <img src="https://static.wikia.nocookie.net/among-us-wiki/images/4/4d/My_Name_Geoff.png/revision/latest?cb=20210707205305" height="100"><br>
-      <b>My Name Geoff</b>
-    </td>
-    <td align="center">
-      <img src="https://static.wikia.nocookie.net/among-us-wiki/images/0/01/Glitch.png/revision/latest?cb=20211113023613" height="100"><br>
-      <b>Glitch</b>
-    </td>
+    <td align="center"><img src="https://static.wikia.nocookie.net/among-us-wiki/images/6/6e/Christmas.png/revision/latest?cb=20201009031032" width="100"></td>
+    <td colspan="2"><b>Christmas Bundle</b></td>
   </tr>
-</table>
-
-### 🎮 PlayStation Exclusives
-
-<table>
   <tr>
-    <td align="center">
-      <img src="RATCHET_HAT_URL" height="100"><br>
-      <b>Ratchet's Hat</b>
-    </td>
-    <td align="center">
-      <img src="RATCHET_OUTFIT_URL" height="100"><br>
-      <b>Ratchet's Outfit</b>
-    </td>
-    <td align="center">
-      <img src="CLANK_PET_URL" height="100"><br>
-      <b>Clank Pet</b>
-    </td>
+    <td align="center"><img src="https://static.wikia.nocookie.net/among-us-wiki/images/d/db/Can%27tdy_Cane.png/revision/latest?cb=20210616151540" width="72"></td>
+    <td>Can'tdy Cane</td>
+    <td><code>hat_pk06_Candycanes</code></td>
   </tr>
-</table>
-
-### 🟢 Xbox Exclusives
-
-<table>
   <tr>
-    <td align="center">
-      <img src="SPARTAN_HELMET_URL" height="100"><br>
-      <b>Spartan Helmet</b>
-    </td>
-    <td align="center">
-      <img src="SPARTAN_ARMOR_URL" height="100"><br>
-      <b>Spartan Armor</b>
-    </td>
-    <td align="center">
-      <img src="GUILTY_SPARK_URL" height="100"><br>
-      <b>Guilty Spark Pet</b>
-    </td>
+    <td align="center"><img src="https://static.wikia.nocookie.net/among-us-wiki/images/5/57/Evergreen.png/revision/latest?cb=20210616154353" height="72"></td>
+    <td>Evergreen</td>
+    <td><code>hat_pk06_tree</code></td>
   </tr>
-</table>
-
-### 🧊 Exclusive Cosmicubes
-
-<table>
   <tr>
-    <td align="center">
-      <img src="INNERSLOTH_COSMICUBE_URL" width="300"><br>
-      <b>Innersloth Cosmicube</b>
-    </td>
+    <td align="center"><img src="https://static.wikia.nocookie.net/among-us-wiki/images/a/a4/Frosted.png/revision/latest?cb=20210616165235" height="72"></td>
+    <td>Frosted</td>
+    <td><code>hat_pk06_Snowman</code></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://static.wikia.nocookie.net/among-us-wiki/images/1/1b/Gift_Wrapped.png/revision/latest?cb=20210616165348" width="72"></td>
+    <td>Gift Wrapped</td>
+    <td><code>hat_pk06_Present</code></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://static.wikia.nocookie.net/among-us-wiki/images/c/c1/Lit_Up.png/revision/latest?cb=20210616154142" width="72"></td>
+    <td>Lit Up</td>
+    <td><code>hat_pk06_Lights</code></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://static.wikia.nocookie.net/among-us-wiki/images/c/c3/Oh_Dear%2C_Rain.png/revision/latest?cb=20210616144158" width="72"></td>
+    <td>Oh Dear, Rain</td>
+    <td><code>hat_pk06_Reindeer</code></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://static.wikia.nocookie.net/among-us-wiki/images/3/3d/Presents_Dude.png/revision/latest?cb=20210616165319" width="72"></td>
+    <td>Presents Dude</td>
+    <td><code>hat_pk06_Santa</code></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://static.wikia.nocookie.net/among-us-wiki/images/6/60/Toy_Dude.png/revision/latest?cb=20210616161909" width="72"></td>
+    <td>Toy Dude</td>
+    <td><code>hat_pk06_ElfHat</code></td>
+  </tr>
+
+  <tr>
+    <td align="center"><img src="https://static.wikia.nocookie.net/among-us-wiki/images/2/2e/Halloween_Hat_Bundle_2019_cover_art.png/revision/latest?cb=20241004040747" width="100"></td>
+    <td colspan="2"><b>Halloween Hat Bundle 2019</b></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://static.wikia.nocookie.net/among-us-wiki/images/6/61/Batbean.png/revision/latest?cb=20210616151839" width="72"></td>
+    <td>Batbean</td>
+    <td><code>hat_pkHW01_CatEyes</code></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://static.wikia.nocookie.net/among-us-wiki/images/e/e6/Batty.png/revision/latest?cb=20210616145327" width="72"></td>
+    <td>Batty</td>
+    <td><code>hat_pkHW01_BatWings</code></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://static.wikia.nocookie.net/among-us-wiki/images/c/cb/Chop-chop.png/revision/latest?cb=20210616170925" width="72"></td>
+    <td>Chop-chop</td>
+    <td><code>hat_pkHW01_Machete</code></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://static.wikia.nocookie.net/among-us-wiki/images/b/bf/Imp-ressive.png/revision/latest?cb=20210616155659" width="72"></td>
+    <td>Imp-ressive</td>
+    <td><code>hat_pkHW01_Horns</code></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://static.wikia.nocookie.net/among-us-wiki/images/e/ef/Mask%2C_the_Monster_Mask.png/revision/latest?cb=20250129072211" width="72"></td>
+    <td>Mask, the Monster Mask</td>
+    <td><code>hat_pkHW01_ScaryBag</code></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://static.wikia.nocookie.net/among-us-wiki/images/9/94/MoRawk.png/revision/latest?cb=20210616170550" width="72"></td>
+    <td>MoRawk</td>
+    <td><code>hat_pkHW01_Mohawk</code></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://static.wikia.nocookie.net/among-us-wiki/images/d/d4/Plagued_hat.png/revision/latest?cb=20211113205046" width="72"></td>
+    <td>Plagued (Hat)</td>
+    <td><code>hat_pkHW01_PlagueHat</code></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://static.wikia.nocookie.net/among-us-wiki/images/2/2a/Punkin.png/revision/latest?cb=20210616170612" width="72"></td>
+    <td>Punkin</td>
+    <td><code>hat_pkHW01_Pumpkin</code></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://static.wikia.nocookie.net/among-us-wiki/images/5/55/Walk_the_Plank.png/revision/latest?cb=20210616170826" width="72"></td>
+    <td>Walk the Plank</td>
+    <td><code>hat_pkHW01_Pirate</code></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://static.wikia.nocookie.net/among-us-wiki/images/f/fd/Wearwolf.png/revision/latest?cb=20210616162346" width="72"></td>
+    <td>Wearwolf</td>
+    <td><code>hat_pkHW01_Wolf</code></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://static.wikia.nocookie.net/among-us-wiki/images/d/d7/Witch_One.png/revision/latest?cb=20210616164208" width="72"></td>
+    <td>Witch One</td>
+    <td><code>hat_pkHW01_Witch</code></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://static.wikia.nocookie.net/among-us-wiki/images/9/9b/Great_Goalie.png/revision/latest?cb=20210616165927" width="72"></td>
+    <td>Great Goalie</td>
+    <td><code>visor_pk01_FredVisor</code></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://static.wikia.nocookie.net/among-us-wiki/images/d/d9/Plagued_visor_cosmetic.png/revision/latest?cb=20211113204013" width="72"></td>
+    <td>Plagued (Visor)</td>
+    <td><code>visor_pk01_PlagueVisor</code></td>
+  </tr>
+
+  <tr>
+    <th colspan="3">Limited & Event Cosmetics</th>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://static.wikia.nocookie.net/among-us-wiki/images/0/05/New_Years_2019.png/revision/latest?cb=20210616143838" height="72"></td>
+    <td>New Years 2019</td>
+    <td><code>hat_NewYears2018</code></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://static.wikia.nocookie.net/among-us-wiki/images/9/90/Traffic_Jam_purple.png/revision/latest?cb=20210708124157" width="72"></td>
+    <td>Traffic Jam - Purple</td>
+    <td><code>hat_Traffic_Purple</code></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://static.wikia.nocookie.net/among-us-wiki/images/4/4d/My_Name_Geoff.png/revision/latest?cb=20210707205305" width="72"></td>
+    <td>My Name Geoff</td>
+    <td><code>hat_geoff</code></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://static.wikia.nocookie.net/among-us-wiki/images/0/01/Glitch.png/revision/latest?cb=20211113023613" height="72"></td>
+    <td>Glitch</td>
+    <td><code>pet_test</code></td>
+  </tr>
+
+  <tr>
+    <th colspan="3">PlayStation Exclusives</th>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://static.wikia.nocookie.net/among-us-wiki/images/e/e7/Ratchet%27s_Cap.png/revision/latest?cb=20220331181828" width="72"></td>
+    <td>Ratchet's Cap</td>
+    <td><code>hat_ratchet</code></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://static.wikia.nocookie.net/among-us-wiki/images/2/27/Ratchet%27s_Jumpsuit.png/revision/latest?cb=20220331180348" height="72"></td>
+    <td>Ratchet's Jumpsuit</td>
+    <td><code>skin_ratchet</code></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://static.wikia.nocookie.net/among-us-wiki/images/8/86/Clank.png/revision/latest?cb=20220331182838" height="72"></td>
+    <td>Clank</td>
+    <td><code>pet_clank</code></td>
+  </tr>
+
+  <tr>
+    <th colspan="3">Xbox Exclusives</th>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://static.wikia.nocookie.net/among-us-wiki/images/6/6b/Spartan_Helmet.png/revision/latest?cb=20220331184730" width="72"></td>
+    <td>Spartan Helmet</td>
+    <td><code>hat_halospartan</code></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://static.wikia.nocookie.net/among-us-wiki/images/a/a9/Spartan_Armor.png/revision/latest?cb=20220331184855" height="72"></td>
+    <td>Spartan Armor</td>
+    <td><code>skin_halospartan</code></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://static.wikia.nocookie.net/among-us-wiki/images/7/73/Guilty_Spark.png/revision/latest?cb=20220331185004" width="72"></td>
+    <td>Guilty Spark</td>
+    <td><code>pet_GuiltySpark</code></td>
+  </tr>
+
+  <tr>
+    <th colspan="3">Exclusive Cosmicubes</th>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://static.wikia.nocookie.net/among-us-wiki/images/c/c1/Innersloth_Cosmicube_cover.png/revision/latest?cb=20220331221356" height="100"></td>
+    <td>Innersloth Cosmicube</td>
+    <td>—</td>
   </tr>
 </table>
+
+<sub>Images and cosmetic information sourced from the Among Us Wiki.</sub>
