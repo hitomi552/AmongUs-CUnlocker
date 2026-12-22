@@ -2,7 +2,9 @@
 
 Christmas Bundle
 <img src="https://static.wikia.nocookie.net/among-us-wiki/images/6/6e/Christmas.png/revision/latest?cb=20201009031032" alt="Christmas Bundle" width="47"><details open>
-<summary><b>Included Cosmetics (8)</b></summary><table>
+<summary><b>Included Cosmetics (8)</b></summary>
+
+<table>
   <tr>
     <th width="72">Preview</th>
     <th width="180">Cosmetic</th>
