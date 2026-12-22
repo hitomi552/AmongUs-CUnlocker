@@ -12,17 +12,19 @@
 <p align="center">
   <a href="#project-scope">About</a> &nbsp;·&nbsp;
   <a href="#cosmetic-index">Cosmetic Index</a> &nbsp;·&nbsp;
-  <a href="#usage-boundaries">Usage Boundaries</a> &nbsp;·&nbsp;
-  <a href="#risk-and-ownership">Risk &amp; Ownership</a> &nbsp;·&nbsp;
+  <a href="#disclaimer">Disclaimer</a> &nbsp;·&nbsp;
+  <a href="#usage-guidelines">Usage Guidelines</a> &nbsp;·&nbsp;
   <a href="#releases">Releases</a>
 </p>
 
 <a name="project-scope"></a>
 <h2>◈ Project Scope</h2>
 
-<p>A standalone, unofficial utility for studying how Among Us manages rare cosmetic items and persistent account inventories. The focus is on documenting legacy collections and investigating the recovery of cosmetics already associated with a legitimate entitlement.</p>
+<p>This plugin is an unofficial tool for the <b>Steam and Epic Games versions of Among Us</b>, developed to investigate and test cosmetic item acquisition and recovery mechanisms.</p>
 
-<p>The index below identifies the cosmetic items covered by this project. Inclusion in the index does not establish ownership, availability, or permission to obtain a particular item.</p>
+<p><b>Launch and menu operation have been tested on Among Us version 19.1 for both Steam and Epic Games.</b> Future game updates may affect functionality and compatibility. Successful acquisition or recovery operations, or the appearance of cosmetics in-game, do not guarantee persistent ownership on an account.</p>
+
+<p><b>This plugin is intended exclusively for educational and non-commercial research purposes. Misuse is prohibited.</b></p>
 
 <a name="cosmetic-index"></a>
 <h2>🗂️ Cosmetic Index</h2>
@@ -229,36 +231,50 @@
 
 <sub>Images and cosmetic information sourced from the <a href="https://among-us.fandom.com/">Among Us Wiki</a>.</sub>
 
-<a name="usage-boundaries"></a>
-<h2>🧭 Usage Boundaries</h2>
+<a name="disclaimer"></a>
+<h2>📑 Disclaimer</h2>
 
-<p>This project is intended for non-commercial, educational and authorized inventory research, not for gaining access to another player's account or acquiring items without permission.</p>
+<p>This project is maintained by <a href="https://github.com/hitomi552"><b>hitomi552</b></a>. It is intended exclusively for educational and non-commercial research into the acquisition and recovery of cosmetic items in Among Us.</p>
+
+<p><b>This project is not affiliated with, endorsed by, or supported by Innersloth LLC in any capacity.</b></p>
+
+<p>By downloading, installing, or using this software, you acknowledge and agree to the following:</p>
 
 <ul>
-  <li>Work only with accounts you control and environments in which the activity is expressly permitted.</li>
-  <li>Respect cosmetic ownership and purchases. Do not bypass account authorization or entitlement requirements.</li>
-  <li>Do not disrupt gameplay, interfere with other users, or modify official services without authorization.</li>
-  <li>Keep account credentials private and discontinue use if the utility produces unexpected results.</li>
+  <li>You are solely responsible for how you use this software.</li>
+  <li>You must not use this software to violate Innersloth's <a href="https://www.innersloth.com/terms-of-use-for-the-games/">Terms of Use</a> or intentionally disrupt the experience of other players.</li>
+  <li>To the extent permitted by applicable law, the developers and contributors disclaim liability for:
+    <ul>
+      <li>Direct or indirect harm resulting from the use or misuse of this software.</li>
+      <li>Violations of third-party rules, policies, or terms of service.</li>
+      <li>Account suspensions, permanent bans, loss of cosmetics or data, and other damages arising from the use of this utility.</li>
+    </ul>
+  </li>
+  <li>Persistent cosmetic ownership, future compatibility, and continued functionality are not guaranteed.</li>
 </ul>
 
-<p>Check the official <a href="https://www.innersloth.com/terms-of-use-for-the-games/">Terms of Use</a> and <a href="https://www.innersloth.com/among-us-mod-policy/">Mod Policy</a> before proceeding. Permission to use a private lobby does not constitute permission to disregard those policies.</p>
+<p><b>Intellectual Property Notice:</b> Among Us, its names, logos, cosmetic items, and other related assets belong to Innersloth LLC or their respective rights holders. © Innersloth LLC. Users must review the applicable <a href="https://www.innersloth.com/among-us-mod-policy/">Among Us Mod Policy</a> and related terms before using this software.</p>
 
-<a name="risk-and-ownership"></a>
-<h2>📑 Risk &amp; Ownership</h2>
+<blockquote><p>⚠️ This software is provided <b>as is</b>, without warranties of safety, continued operation, support, or fitness for a particular purpose.</p></blockquote>
 
-<p><b>Independent project.</b> Among Us Unlocker is maintained by <a href="https://github.com/hitomi552">hitomi552</a> and is not an official Innersloth product. Innersloth LLC has not sponsored, approved, or endorsed this project.</p>
+<a name="usage-guidelines"></a>
+<h2>🧭 Usage Guidelines</h2>
 
-<p><b>Account risk.</b> Third-party utilities can present account and security risks. Use that violates applicable rules may result in revoked cosmetic access, loss of progress, account suspension, or a permanent ban.</p>
+<p><b>When using Among Us Unlocker, observe the following rules:</b></p>
 
-<p><b>No guarantee.</b> The software is distributed as is. Functionality, cosmetic persistence, future compatibility and security are not guaranteed, and a game or server update may change or prevent operation. Users are responsible for their decisions about using it.</p>
+<ol>
+  <li><b>Use this software only for educational and non-commercial research.</b></li>
+  <li>Do not access another person's account without authorization or acquire items for which you have no legitimate entitlement.</li>
+  <li>Do not use the software to disrupt public lobbies or harm the experience of other players.</li>
+  <li>Respect Innersloth's Terms of Use and the integrity of the game.</li>
+  <li>If unexpected behavior or issues occur, discontinue use immediately.</li>
+</ol>
 
-<p><b>Limitation of liability.</b> To the extent allowed by applicable law, maintainers and contributors accept no liability for damage, data loss, account restrictions, or other losses caused by the use or misuse of this software.</p>
-
-<p><b>Rights and attribution.</b> Among Us and its artwork, cosmetics, names, trademarks, and related materials belong to Innersloth LLC or their respective rights holders. © Innersloth LLC. This project makes no claim to ownership of the referenced game assets.</p>
+<blockquote><p>🚫 Misuse may result in restrictions on your Among Us account, including a permanent ban. <b>This project does not condone cheating, unauthorized access, or abuse.</b></p></blockquote>
 
 <a name="releases"></a>
 <h2>📦 Releases</h2>
 
 <p><b>Current project version: v1.0</b></p>
 
-<p>See the <a href="https://github.com/hitomi552/AmongUs-Unlocker-real/releases">release archive</a> for available files and release notes. Read the usage boundaries and risk information before proceeding.</p>
+<p>See the <a href="https://github.com/hitomi552/AmongUs-Unlocker-real/releases">release archive</a> for available files and release notes. Read the disclaimer and usage guidelines before proceeding.</p>
