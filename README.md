@@ -1,10 +1,6 @@
 <h2>🔓 Unlockable Cosmetics</h2>
 
-<h3>Christmas Bundle</h3>
-
-<img src="https://static.wikia.nocookie.net/among-us-wiki/images/6/6e/Christmas.png/revision/latest?cb=20201009031032" alt="Christmas Bundle" width="47">
-
-<details open="open"><summary>Included Cosmetics (8)</summary>
+<details open="open"><summary><img src="https://static.wikia.nocookie.net/among-us-wiki/images/6/6e/Christmas.png/revision/latest?cb=20201009031032" alt="Christmas Bundle" height="36" align="middle"> <b>Christmas Bundle</b> · 8 cosmetics</summary>
 <table>
   <tr>
     <th width="72">Preview</th>
@@ -54,13 +50,7 @@
 </table>
 </details>
 
-<hr>
-
-<h3>Halloween Hat Bundle 2019</h3>
-
-<img src="https://static.wikia.nocookie.net/among-us-wiki/images/2/2e/Halloween_Hat_Bundle_2019_cover_art.png/revision/latest?cb=20241004040747" alt="Halloween Hat Bundle 2019" height="55">
-
-<details open="open"><summary>Included Cosmetics (13)</summary>
+<details open="open"><summary><img src="https://static.wikia.nocookie.net/among-us-wiki/images/2/2e/Halloween_Hat_Bundle_2019_cover_art.png/revision/latest?cb=20241004040747" alt="Halloween Hat Bundle 2019" height="36" align="middle"> <b>Halloween Hat Bundle 2019</b> · 13 cosmetics</summary>
 <table>
   <tr>
     <th width="72">Preview</th>
@@ -135,8 +125,6 @@
 </table>
 </details>
 
-<hr>
-
 <h3>Limited & Event Cosmetics</h3>
 
 <table>
@@ -167,8 +155,6 @@
   </tr>
 </table>
 
-<hr>
-
 <h3>PlayStation Exclusives</h3>
 
 <table>
@@ -193,8 +179,6 @@
     <td><code>pet_clank</code></td>
   </tr>
 </table>
-
-<hr>
 
 <h3>Xbox Exclusives</h3>
 
@@ -221,8 +205,6 @@
   </tr>
 </table>
 
-<hr>
-
 <h3>Exclusive Cosmicubes</h3>
 
 <table>
@@ -237,7 +219,5 @@
     <td>—</td>
   </tr>
 </table>
-
-<hr>
 
 <sub>Images and cosmetic information sourced from the <a href="https://among-us.fandom.com/">Among Us Wiki</a>.</sub>
