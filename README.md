@@ -69,7 +69,7 @@
 <table>
   <tr>
     <th width="120">Preview</th>
-    <th width="240">Cosmetic</th>
+    <th width="48">Cosmetic</th>
     <th width="280">Cosmetic ID</th>
   </tr>
   <tr>
