@@ -1,7 +1,8 @@
 <h1 align="center">Among Us CUnlocker</h1>
 
 <p align="center">
-  <b>Unlock Rare Cosmetics</b>
+  <b>Unlock Rare Cosmetics
+If you like this project, please consider leaving a ⭐!</b>
 </p>
 
 <p align="center">
