@@ -1,7 +1,7 @@
 <h1 align="center">Among Us Unlocker</h1>
 
 <p align="center">
-  <b>Rare cosmetics, legacy collections, and inventory persistence.</b>
+  <b>Unlock Rare Cosmetics</b>
 </p>
 
 <p align="center">
