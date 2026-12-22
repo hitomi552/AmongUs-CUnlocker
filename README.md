@@ -1,3 +1,69 @@
+<h1 align="center">🔓 Among Us Unlocker</h1>
+
+<p align="center">
+  <a href="https://github.com/hitomi552/AmongUs-Unlocker-real/releases/latest"><img src="https://img.shields.io/github/v/release/hitomi552/AmongUs-Unlocker-real?style=flat-square&amp;label=Version&amp;color=brightgreen" alt="Latest release"></a>
+  <a href="https://github.com/hitomi552/AmongUs-Unlocker-real/releases"><img src="https://img.shields.io/github/downloads/hitomi552/AmongUs-Unlocker-real/total?style=flat-square&amp;label=Downloads&amp;color=deeppink" alt="Total downloads"></a>
+</p>
+
+<p align="center">An unofficial Among Us utility focused on rare and exclusive cosmetics, legacy items, and persistent cosmetic recovery.</p>
+<p align="center"><b>Intended for educational and authorized research purposes.</b></p>
+
+<hr>
+
+<h2>📋 Table of Contents</h2>
+
+<ul>
+  <li><a href="#overview">Overview</a></li>
+  <li><a href="#ethical-use-protocol">Ethical Use Protocol</a></li>
+  <li><a href="#disclaimer">Disclaimer</a></li>
+  <li><a href="#unlockable-cosmetics">Unlockable Cosmetics</a></li>
+  <li><a href="#download">Download</a></li>
+</ul>
+
+<a name="overview"></a>
+<h2>🌐 Overview</h2>
+
+<p>Among Us Unlocker is an independent research project exploring cosmetic inventories, persistent cosmetic access, and the recovery of legitimately owned rare or discontinued cosmetic items in Among Us.</p>
+<p>The project documents limited-time bundles, event rewards, platform-exclusive items, and other collectible cosmetics. Cosmetic availability, compatibility, and persistence may change; permanent access is not guaranteed.</p>
+
+<a name="ethical-use-protocol"></a>
+<h2>🛑 Ethical Use Protocol</h2>
+
+<p><b>Responsible use of this utility requires the following:</b></p>
+
+<ol>
+  <li>Use it only on accounts you own and in environments where you have authorization to conduct testing.</li>
+  <li>Limit recovery to cosmetics you are legitimately entitled to access. Do not bypass purchases, account permissions, or other entitlement restrictions.</li>
+  <li>Do not interfere with public matches, other players, official game services, or account security.</li>
+  <li>Follow Innersloth's <a href="https://www.innersloth.com/terms-of-use-for-the-games/">Terms of Use</a> and applicable policies. Private testing does not override those rules.</li>
+  <li>Stop using the utility if unexpected behavior, account restrictions, or security concerns arise.</li>
+</ol>
+
+<blockquote><p><b>⚠️ Misuse may lead to account restrictions, including permanent bans. This project does not encourage cheating, unauthorized access, or abuse of game services.</b></p></blockquote>
+
+<a name="disclaimer"></a>
+<h2>⚠️ Disclaimer</h2>
+
+<p>This independent project is maintained by <a href="https://github.com/hitomi552">hitomi552</a> and is intended for educational and authorized, non-commercial research into cosmetic systems.</p>
+
+<p><b>This project is not affiliated with, endorsed by, or supported by Innersloth LLC.</b></p>
+
+<p>Users are responsible for evaluating whether their use is permitted and for complying with all applicable platform rules, Innersloth's <a href="https://www.innersloth.com/terms-of-use-for-the-games/">Terms of Use</a>, and its <a href="https://www.innersloth.com/among-us-mod-policy/">Among Us Mod Policy</a> where applicable.</p>
+
+<p>To the extent permitted by applicable law, the maintainers and contributors disclaim liability for consequences arising from the use or misuse of this software, including:</p>
+
+<ul>
+  <li>Account restrictions, suspensions, and permanent bans.</li>
+  <li>Loss of access to cosmetics, account data, or game progress.</li>
+  <li>Incompatibility caused by updates to the game or related services.</li>
+  <li>Damage or losses resulting from misuse or violation of third-party rules.</li>
+</ul>
+
+<p><b>Intellectual Property:</b> Among Us, its associated names, logos, artwork, and cosmetic assets are owned by Innersloth LLC or their respective rights holders. © Innersloth LLC. Their inclusion in this documentation is for identification and reference purposes; this project does not claim ownership of these assets.</p>
+
+<blockquote><p>⚠️ This software is provided <b>"as is"</b>, without warranties of safety, reliability, compatibility, continued operation, or fitness for a particular purpose. No guarantee of policy compliance or permanent cosmetic access is made. Use responsibly.</p></blockquote>
+
+<a name="unlockable-cosmetics"></a>
 <h2>🔓 Unlockable Cosmetics</h2>
 
 <details open="open"><summary><img src="https://static.wikia.nocookie.net/among-us-wiki/images/6/6e/Christmas.png/revision/latest?cb=20201009031032" alt="Christmas Bundle" height="36" align="middle"> <b>Christmas Bundle</b> · 8 cosmetics</summary>
@@ -201,3 +267,9 @@
 </table>
 
 <sub>Images and cosmetic information sourced from the <a href="https://among-us.fandom.com/">Among Us Wiki</a>.</sub>
+
+<a name="download"></a>
+<h2>⬇️ Download</h2>
+
+<p>Release information and available versions can be found on the <a href="https://github.com/hitomi552/AmongUs-Unlocker-real/releases">GitHub Releases</a> page.</p>
+<p>Review the ethical-use guidelines and disclaimer before using any release.</p>
